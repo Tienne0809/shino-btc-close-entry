@@ -7,10 +7,20 @@ Writes one exact BTC price call plus one sentence of reasoning to
 
 import os
 
-ENTRY = (
-    "$42,913 - Bitcoin closes just under the $43,000 level as sellers "
-    "extend the slide from the $43,337 reading on 5 December."
-)
+PRICE_CALL = "$42,913"
+LEVEL = "$43,000"
+SLIDE_ANCHOR = "$43,337"
+ANCHOR_DATE = "5 December"
+
+
+def build_entry(price: str, level: str, anchor: str, day: str) -> str:
+    return (
+        f"{price} - Bitcoin closes just under the {level} level as sellers "
+        f"extend the slide from the {anchor} reading on {day}."
+    )
+
+
+ENTRY = build_entry(PRICE_CALL, LEVEL, SLIDE_ANCHOR, ANCHOR_DATE)
 
 
 def main() -> None:
