@@ -1,6 +1,8 @@
 # Bitcoin Closing Price on 7 December
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--shino--bitcoin--closing--price--on--7--december--ce99d0a2-blue)](https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![make.fun](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/Tienne0809/shino-btc-close-entry/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/Tienne0809/shino-btc-close-entry/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 
 Entry for the [Bitcoin Closing Price on 7 December](https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) bounty on make.fun.
 
